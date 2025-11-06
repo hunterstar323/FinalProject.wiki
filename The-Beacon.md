@@ -35,15 +35,25 @@ Ahora, vamos a ver los diferentes requerimientos necesarios para la plataforma, 
 
 ### Funcionales:
 **1.** La aplicacion debe mostrar un menu principal para acceder a las diferentes secciones que ofrece.
+
 **2.** La aplicacion debe permitir visualizar una lista de generos (terror, accion, anime, drama, musical, etc)
+
 **3.** La aplicación debe permitir visualizar la información básica de cada película o serie, incluyendo título, sinopsis, género y plataforma donde se puede encontrar/visualizar.
+
 **4.** La aplicacion debe presentar una seccion de "Acerca de", la cual permita mostrar mejor la descripcion del proyecto y el link al repositorio
+
 **5.** La aplicacion debe permitir agregar diferentes peliculas o series a una lista de "Favoritos" que se almacenaran localmente en la lista del usuario
+
 **6.** La aplicacion debe permitir consultar la lista de "Favoritos" y las peliculas que ha agregado dentro de esta
+
 **7.** La aplicacion debe permitir eliminar series y peliculas de su lista de "Favoritos"
+
 **8.**
+
 **9.**
+
 **10.**
+
 
 ### No funcionales:
 **1.** La aplicacion debe cargar rapidamente las pantallas sin retrasos notables durante la navegacion
