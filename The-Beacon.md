@@ -60,11 +60,11 @@ Ahora, vamos a ver los diferentes requerimientos necesarios para la plataforma, 
 
 **2.** Se deben utilizar colores y fuentes de texto minimalistas y legibles para evitar fatiga visual
 
-**3.**
+**3.** Se debe mantener un estilo visual y uniforme para cada seccion de la plataforma
 
-**4.**
+**4.** Los botones, listas y elementos tactiles deben responder de forma optima, evitando lentos tiempos de respuesta
 
-**5.** 
+**5.** La estructura de la aplicacion debe permitir agregar nuevos generos y titulos sin necesidad de afectar la logica principal de la plataforma
 
 ## Historias de usuario:
 
