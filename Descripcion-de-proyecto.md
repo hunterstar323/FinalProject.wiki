@@ -15,7 +15,11 @@ De esta misma problematica surge una solucion: _The beacon_. Una plataforma que 
 
 ## Objetivos
 
-De este contexto, surge el objetivo general
+De este contexto, surge el objetivo general y los objetivos especificos:
+
+### Objetivo general:
+
+Desarrollar la aplicacion movil "The Beacon", que permita a los usuarios explorar información básica sobre películas y series de manera organizada, visualmente atractiva y sencilla de usar; ofreciendo diversos datos sobre la multimedia a consultar y facilitando así la elección de contenido sin necesidad de buscar en múltiples sitios.
 
 
 ## Requerimientos:
