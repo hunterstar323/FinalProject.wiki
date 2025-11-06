@@ -57,10 +57,15 @@ Ahora, vamos a ver los diferentes requerimientos necesarios para la plataforma, 
 
 ### No funcionales:
 **1.** La aplicacion debe cargar rapidamente las pantallas sin retrasos notables durante la navegacion
+
 **2.** Se deben utilizar colores y fuentes de texto minimalistas y legibles para evitar fatiga visual
+
 **3.**
+
 **4.**
+
 **5.** 
+
 ## Historias de usuario:
 
 ## Mockups base para la realizacion:
