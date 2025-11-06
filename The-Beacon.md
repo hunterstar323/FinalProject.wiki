@@ -48,12 +48,12 @@ Ahora, vamos a ver los diferentes requerimientos necesarios para la plataforma, 
 
 **7.** La aplicacion debe permitir eliminar series y peliculas de su lista de "Favoritos"
 
-**8.**
+**8.** La aplicacion debe contener un link dentro de la descripcion de cada serie o pelicula, que rediriga a la pagina oficial en la cual pueda verla
 
-**9.**
+**9.** La aplicacion debe permitir realizar una busqueda por nombre, para encontrar peliculas y series especificas que desee el usuario
 
-**10.**
-
+**10.** La aplicacion debe recordar la lista de favoritos para futuras sesiones del usuario dentro de la aplicacion
+ 
 
 ### No funcionales:
 **1.** La aplicacion debe cargar rapidamente las pantallas sin retrasos notables durante la navegacion
