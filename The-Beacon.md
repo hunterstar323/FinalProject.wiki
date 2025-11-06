@@ -113,3 +113,5 @@ Seccion de peliculas y series principal y/o resultados de busqueda
 <img width="378" height="822" alt="image" src="https://github.com/user-attachments/assets/0e6d21ea-0020-4681-b120-e9cfe5459715" />
 
 Seccion de informacion para pelicula
+
+
