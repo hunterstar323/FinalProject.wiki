@@ -101,3 +101,15 @@ Ahora, vamos a ver los diferentes requerimientos necesarios para la plataforma, 
 ## Mockups base para la realizacion:
 
 Ahora, se muestran los mockups realizados como base para el desarrollo del proyecto. Al final de esto se adjuntará el link a visualizar todos los mockups juntos en la plataforma desarrollada.
+
+<img width="382" height="831" alt="image" src="https://github.com/user-attachments/assets/b286ae2a-b32c-4c03-b864-475f0cd8599f" />
+
+Pestaña principal de The beacon
+
+<img width="385" height="833" alt="image" src="https://github.com/user-attachments/assets/57427e21-e976-4059-a0a6-e4a17b951ae2" />
+
+Seccion de peliculas y series principal y/o resultados de busqueda
+
+<img width="378" height="822" alt="image" src="https://github.com/user-attachments/assets/0e6d21ea-0020-4681-b120-e9cfe5459715" />
+
+Seccion de informacion para pelicula
