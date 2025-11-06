@@ -30,10 +30,22 @@ Desarrollar la aplicacion movil "The Beacon", que permita a los usuarios explora
 * Facilitar la organizacion de contenido a gusto del usuario. Ofreciendo herramientas como listas personales dentro de la aplicacion.
 
 ## Requerimientos:
+
+Ahora, vamos a ver los diferentes requerimientos necesarios para la plataforma, tanto los funcionales como los no funcionales
+
 ### Funcionales:
+1. La aplicacion debe mostrar un menu principal para acceder a las diferentes secciones que ofrece.
+2. La aplicacion debe permitir visualizar una lista de generos (terror, accion, anime, drama, musical, etc)
+3. La aplicación debe permitir visualizar la información básica de cada película o serie, incluyendo título, sinopsis, género y plataforma donde se puede encontrar/visualizar.
+4. La aplicacion debe presentar una seccion de "Acerca de", la cual permita mostrar mejor la descripcion del proyecto y el link al repositorio
+5. La aplicacion debe permitir agregar diferentes peliculas o series a una lista de "Favoritos" que se almacenaran localmente en la lista del usuario
+6. La aplicacion debe permitir consultar la lista de "Favoritos" y las peliculas que ha agregado dentro de esta
+7. La aplicacion debe permitir eliminar series y peliculas de su lista de "Favoritos"
 
 ### No funcionales:
-
+1. La aplicacion debe cargar rapidamente las pantallas sin retrasos notables durante la navegacion
+2. Se deben utilizar colores y fuentes de texto minimalistas y legibles para evitar fatiga visual
+3. 
 ## Historias de usuario:
 
 ## Mockups base para la realizacion:
