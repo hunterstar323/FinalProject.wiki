@@ -100,3 +100,4 @@ Ahora, vamos a ver los diferentes requerimientos necesarios para la plataforma, 
 
 ## Mockups base para la realizacion:
 
+Ahora, se muestran los mockups realizados como base para el desarrollo del proyecto. Al final de esto se adjuntará el link a visualizar todos los mockups juntos en la plataforma desarrollada.
