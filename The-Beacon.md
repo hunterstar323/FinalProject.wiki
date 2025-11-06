@@ -86,17 +86,17 @@ Ahora, vamos a ver los diferentes requerimientos necesarios para la plataforma, 
 
 **9.** Como usuario, quiero poder regresar a la pantalla anterior, para navegar sin perderme.
 
-**10.** Como usuario,
+**10.** Como usuario, quiero que la lista de favoritos se guarde automáticamente, para no perder mis selecciones al cerrar la app.
  
-**11.** Como usuario,
+**11.** Como usuario, quiero que la aplicación tenga una sección de “Acerca de”, para conocer información del autor o proyecto.
 
-**12.** Como usuario,
+**12.** Como usuario, quiero que la navegación sea clara y consistente, para no confundirme al moverse entre secciones.
 
-**13.** Como usuario,
+**13.** Como usuario, quiero que la aplicación mantenga un estilo visual uniforme, para sentir que la interfaz es coherente y agradable.
 
-**14.** Como usuario,
+**14.** Como usuario, quiero que la aplicación cargue rápido, para no experimentar esperas innecesarias.
 
-**15.** Como usuario,
+**15.** Como usuario, quiero que la aplicación no se cierre inesperadamente, para tener una experiencia estable.
 
 ## Mockups base para la realizacion:
 
