@@ -68,23 +68,23 @@ Ahora, vamos a ver los diferentes requerimientos necesarios para la plataforma, 
 
 ## Historias de usuario:
 
-**1.** Como usuario,
+**1.** Como usuario, quiero visualizar una lista de géneros, para seleccionar el tipo de contenido que me interesa.
 
-**2.** Como usuario,
+**2.** Como usuario, quiero ver la sinopsis de una película o serie, para saber de qué trata antes de verla.
 
-**3.** Como usuario,
+**3.** Como usuario, quiero ver la plataforma donde se encuentra disponible la película o serie, para saber dónde puedo verla.
 
-**4.** Como usuario,
+**4.** Como usuario, quiero visualizar un vinculo que me lleve a la plataforma donde se encuentra disponible la pelicula o serie, para facilitar mi acceso a esta
 
-**5.** Como usuario,
+**5.** Como usuario, quiero marcar contenido como favorito, para guardarlo y revisarlo más adelante.
 
-**6.** Como usuario,
+**6.** Como usuario, quiero acceder a mi lista de favoritos, para encontrar rápidamente el contenido que guardé.
 
-**7.** Como usuario,
+**7.** Como usuario, quiero buscar contenido por nombre, para encontrar películas o series específicas fácilmente.
 
-**8.** Como usuario,
+**8.** Como usuario, quiero que se muestren imágenes o pósters de las películas y series, para reconocer visualmente el contenido.
 
-**9.** Como usuario,
+**9.** Como usuario, quiero poder regresar a la pantalla anterior, para navegar sin perderme.
 
 **10.** Como usuario,
  
