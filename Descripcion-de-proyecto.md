@@ -21,6 +21,13 @@ De este contexto, surge el objetivo general y los objetivos especificos:
 
 Desarrollar la aplicacion movil "The Beacon", que permita a los usuarios explorar información básica sobre películas y series de manera organizada, visualmente atractiva y sencilla de usar; ofreciendo diversos datos sobre la multimedia a consultar y facilitando así la elección de contenido sin necesidad de buscar en múltiples sitios.
 
+### Objetivos especificos:
+
+* Organizar el contenido audivisual de la aplicacion por diversas categorias (como su genero) para facilitar su exploracion y busqueda dentro de la aplicacion
+
+* Permitir una visualizacion basica pero necesaria del contenido audivisual que se encuentra en la aplicacion (Como su sinopsis, poster, y plataforma donde se puede encontrar) Asi como enlaces para dirigirse a su visualizacion
+
+* Facilitar la organizacion de contenido a gusto del usuario. Ofreciendo herramientas como listas personales dentro de la aplicacion.
 
 ## Requerimientos:
 ### Funcionales:
