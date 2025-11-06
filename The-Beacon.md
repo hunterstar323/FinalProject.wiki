@@ -68,5 +68,35 @@ Ahora, vamos a ver los diferentes requerimientos necesarios para la plataforma, 
 
 ## Historias de usuario:
 
+**1.** 
+
+**2.** 
+
+**3.** 
+
+**4.** 
+
+**5.** 
+
+**6.** 
+
+**7.** 
+
+**8.** 
+
+**9.** 
+
+**10.** 
+ 
+**11.**
+
+**12.**
+
+**13.**
+
+**14.**
+
+**15.**
+
 ## Mockups base para la realizacion:
 
